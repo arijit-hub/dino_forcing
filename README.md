@@ -124,7 +124,7 @@ Generating images using pretrained model is super easy. Just use the `src/genera
 In case you find our work useful please don't forget to cite us; else we might just be sad (just kidding)!
 
 ```bibtex
-article{ghoshdegeorge2026dinoforcing,
+@article{ghoshdegeorge2026dinoforcing,
   title={Dino Forcing Flow Models: Do not denoise what you can predict},
   author={Ghosh, Arijit and Degeorge, Lucas and Couairon, Paul and Efros, Alexei A. and Kalogeiton, Vicky and Picard, David},
   shortauthor = {{Ghosh, Degeorge et al.}},
